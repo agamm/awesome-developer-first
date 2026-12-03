@@ -362,6 +362,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Plain](https://plain.com) - API-first customer service platform (support, feedback, rating widgets...).
 * [Propexo](https://www.propexo.com/) - Unified API to integrate with property management systems.
 * [SignatureAPI](https://signatureapi.com) - API-first electronic signatures.
+* [SmartBizCalc](https://smartbizcalc.com/) - Calculator tools for startup costs, contractor pricing, ROI, and 750+ business cost guides — useful for founders building financial projections.
 * [Trophy](https://trophy.so) - APIs for gamified product experiences.
 
 ## Monitoring
