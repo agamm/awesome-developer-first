@@ -346,6 +346,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Pingram](https://www.pingram.io/) - Messaging APIs for email, SMS, voice, and WhatsApp with managed A2P 10DLC.
 * [Stream](https://getstream.io/) - Feed and chat as a service.
 * [SuprSend](https://www.suprsend.com) - Notification infrastructure with workflows, templates and preferences for email, SMS, push, in-app and chat.
+* [textbee](https://textbee.dev) - SMS API that sends and receives text messages through your own Android phone. [![textbee](https://img.shields.io/github/stars/textbee/textbee?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/textbee/textbee)
 * [Twilio](https://www.twilio.com/) - SMS, push notifications, and VoIP APIs.
 * [Vonage](https://www.vonage.com) - Video, SMS, chat, and voice APIs.
 
