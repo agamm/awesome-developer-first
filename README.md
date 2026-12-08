@@ -64,6 +64,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Amazon Q](https://aws.amazon.com/q/developer/) - Amazon’s AI assistant.
 * [Beacon.sh](https://beacon.sh/) - Self‑improving memory for coding agents. [![beacon.sh](https://img.shields.io/github/stars/Asymptote-Labs/agent-beacon?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/Asymptote-Labs/agent-beacon)
 * [Cline](https://cline.bot/) - Open-source VS Code plugin for Claude as a coding assistant. [![cline](https://img.shields.io/github/stars/cline/cline?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/cline/cline)
+* [Mint](https://mint.gg/) - API-first AI 3D model generation, hosted MCP server (`https://mcp.mint.gg/mcp`), and 8,573+ CC0 1.0 GLB models for Three.js, Blender, and game developers.
 * [CodeParrot](https://codeparrot.ai/) - Frontend component AI assistant for VS Code.
 * [CodeSquire](https://codesquire.ai) - Browser extension for AI generation in Jupyter/BigQuery etc.
 * [Cody](https://sourcegraph.com/cody) - Sourcegraph’s coding assistant.
