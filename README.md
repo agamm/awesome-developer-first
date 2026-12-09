@@ -452,6 +452,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Websolr](https://www.websolr.com/) - Open-source and hosted search with Solr.
 
 ## Security
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - Pay-per-call HTTP 402 (Base USDC) security & verification API (80 endpoints) and remote MCP server (`https://x402.fored.id/mcp`, 155 tools) for DNS/TLS, OpenAPI, CI & supply-chain audits, plus [24h express engineering audits](https://fored.id/audit).
 *Products that secure your codebase.*
 * [Bearer](https://www.bearer.com/) - Static application security testing (SAST) tool for JavaScript and Ruby stacks.
 * [GitGuardian](https://www.gitguardian.com/) - Real-time GitHub activity scanner.
