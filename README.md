@@ -85,6 +85,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 
 ## Analytics
 *Track web/app visitors.*
+* [A7s](https://a7s.ai/) - Agent-native web & AI traffic analytics (< 2 KB script) uniting human visitors, non-JS AI crawlers, Google Search Console SEO radars, Cloudflare edge errors, payment revenue attribution, and a 41-tool remote MCP server (`https://a7s.ai/mcp`).
 * [Baremetrics](https://baremetrics.com/) - Subscription analytics for Stripe.
 * [devActivity](https://devactivity.com/) - Contributions analytics with AI Insights, Performance Review, Retrospectives and Gamifications.
 * [Heap](https://heap.io/) - Product analytics API for web and mobile, captures all events. 
