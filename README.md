@@ -403,6 +403,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 ## Payments & Pricing
 *Handling payments, credit card processing, and invoices.*
 * [Braintree](https://www.braintreepayments.com/) - Paypal's take on API-first payments.
+* [EU B2B Compliance & Factur-X API](https://compliance.bltech.tech/) - Zero-dependency REST API & Remote MCP for European B2B e-invoicing (convert any PDF or JSON to hybrid Factur-X PDF/A-3 EN 16931), 31-country EU VAT, live VIES Art. 138 proofs, French INSEE SIRENE KYB, and SEPA IBAN validation.
 * [Increase](https://increase.com/) - Bare-metal banking APIs.
 * [LemonSqueezy](https://www.lemonsqueezy.com/) - SaaS payments - covers more countries and takes care of VAT Tax.
 * [OpenMeter](https://openmeter.io/) - Open-source usage metering for billing and chargeback. [![featured on launchweek.dev](https://img.shields.io/badge/featured-0D1117.svg?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iMzYwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDM2MCAzNjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+IDxyZWN0IHdpZHRoPSI2MCIgaGVpZ2h0PSIzMDAiIGZpbGw9IndoaXRlIi8+IDxyZWN0IHg9IjYwIiB5PSIzMDAiIHdpZHRoPSIxMjAiIGhlaWdodD0iNjAiIGZpbGw9IndoaXRlIi8+IDxyZWN0IHg9IjI0MCIgeT0iMzAwIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9IndoaXRlIi8+IDxyZWN0IHg9IjMwMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjMwMCIgZmlsbD0id2hpdGUiLz4gPHJlY3QgeD0iMTgwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzAwIiBmaWxsPSJ3aGl0ZSIvPiA8L3N2Zz4=)](https://launchweek.dev)
