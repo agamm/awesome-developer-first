@@ -186,6 +186,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 ## Databases & Spreadsheets
 *Storing data and processing it.*
 * [Airtable](https://airtable.com/) - Database and spreadsheet hybrid with an API.
+* [Altertable](https://altertable.ai) - AI-native context lakehouse built on DuckDB. Store or federate data at scale, with shared business context for SQL analytics, apps, and agents.
 * [Apitable](https://apitable.com/) - API-oritented Airtable alternative.
 * [CrateDB](https://crate.io/) - Distributed open-source SQL database for real-time analytics. [![Crate](https://img.shields.io/github/stars/crate/crate?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/crate/crate)
 * [Neon](https://neon.tech/) - Serverless Postgres database with scale-to-zero, branching, autoscaling. [![Neon](https://img.shields.io/github/stars/neondatabase/neon?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/neondatabase/neon)
