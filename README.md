@@ -381,6 +381,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Maple](https://maple.dev/) - OpenTelemetry-native observability for traces, logs, and metrics with dashboards, alerting, and an MCP server. [![Maple](https://img.shields.io/github/stars/MapleTechLabs/maple?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/MapleTechLabs/maple)
 * [Maxim AI](https://www.getmaxim.ai) - End-to-end evaluation and observability platform, helping teams ship their AI agents reliably and 5x faster.
 * [Middleware](https://middleware.io/) - Full-stack observability platform with APM, distributed tracing, logs and infra metrics in one place.
+* [Monoscope](https://monoscopehq.com/) - Open-source, OpenTelemetry-native observability for logs, traces, metrics and full API payloads, with an AI SRE that opens fix pull requests. [![Monoscope](https://img.shields.io/github/stars/monoscope-tech/monoscope?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/monoscope-tech/monoscope)
 * [Oh Dear](https://ohdear.app) - Uptime, performance, SSL certificate, broken link, and DNS monitoring.
 * [Opik](https://www.comet.com/site/products/opik/) - Evaluate, test, and ship LLM applications across your dev and production lifecycles. [![Comet](https://img.shields.io/github/stars/comet-ml/opik?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/comet-ml/opik)
 * [Pagerly](https://pagerly.io) - Manage Oncalls, Tickets, Incidents in Slack.
