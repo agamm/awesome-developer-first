@@ -368,6 +368,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 
 ## Monitoring
 *Monitoring your production application.*
+* [Agnost AI](https://agnost.ai/) - Monitoring and evals for AI agents in production: judges every conversation from your OpenTelemetry traces, turns failures into eval datasets, and runs them as a CI check on pull requests.
 * [Airbrake](https://airbrake.io) - Error monitoring in production.
 * [Anteon](https://getanteon.com/) - Kubernetes monitoring and performance testing — available on CLI, self-hosted, and cloud. [![Anteon](https://img.shields.io/github/stars/getanteon/anteon?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/getanteon/anteon)
 * [Better Stack](https://betterstack.com/) - Uptime monitoring, incident management, and status pages.
