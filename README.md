@@ -436,6 +436,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Apify](https://apify.com/) - Turn websites to an API.
 * [Corsfix](https://corsfix.com) - CORS Proxy to fetch any web resource and bypass CORS errors.
 * [Crawlbase](https://proxycrawl.com/) - Scrape hard-to-scrape websites with proxies.
+* [EveryInfra](https://everyinfra.com/en) - Hosted web data API and remote MCP server providing 871 capabilities across 121 platforms with pay-per-call billing. [![EveryInfra](https://img.shields.io/github/stars/everyinfra/everyinfra-agent-plugins?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/everyinfra/everyinfra-agent-plugins)
 * [Geonode](https://geonode.com) - Rotating residential and datacenter proxies with REST API access.
 * [Proxy Sentinel](https://www.proxysentinel.io) - A self-managed proxy rotator.
 * [ScrapingANT](https://scrapingant.com/) - Scrape with headless chrome.
