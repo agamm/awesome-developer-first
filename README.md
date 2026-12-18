@@ -400,6 +400,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 *Interactions with natural language.*
 * [DialogFlow](https://cloud.google.com/dialogflow) - Voice/text chatbot framework by Google. 
 
+* [Jarbird](https://jarbird.com/compare/) - OpenRouter-compatible `POST /api/v1/chat/completions` meta-router for Anthropic and OpenAI text models, routing non-sensitive workloads across audited relays with OpenRouter fallback and live pricing at `/api/v1/sightings`.
 ## Orchestration
 *Orchestration tools for (micro) services.*
 * [AWS Step Functions](https://aws.amazon.com/step-functions/) - Visual workflow service to build distributed applications and automate processes.
