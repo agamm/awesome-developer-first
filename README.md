@@ -63,6 +63,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Aider](https://aider.chat/) - Open-source terminal AI assistant. [![aider](https://img.shields.io/github/stars/Aider-AI/aider?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/Aider-AI/aider)
 * [Amazon Q](https://aws.amazon.com/q/developer/) - Amazon’s AI assistant.
 * [Beacon.sh](https://beacon.sh/) - Self‑improving memory for coding agents. [![beacon.sh](https://img.shields.io/github/stars/Asymptote-Labs/agent-beacon?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/Asymptote-Labs/agent-beacon)
+* [ClickHouse Loom](https://loom.clickhouse.com/) - Self-hosted MCP server giving coding agents shared memory linked to indexed code, plus code and document search. [![ClickHouse](https://img.shields.io/github/stars/ClickHouse/loom?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/ClickHouse/loom)
 * [Cline](https://cline.bot/) - Open-source VS Code plugin for Claude as a coding assistant. [![cline](https://img.shields.io/github/stars/cline/cline?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/cline/cline)
 * [CodeParrot](https://codeparrot.ai/) - Frontend component AI assistant for VS Code.
 * [CodeSquire](https://codesquire.ai) - Browser extension for AI generation in Jupyter/BigQuery etc.
