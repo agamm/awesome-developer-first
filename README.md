@@ -294,6 +294,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 ## Integrations
 *Integration management systems or products that ease integration development.*
 * [Apideck](https://www.apideck.com) - Integration marketplace builder, one-API with 3rd parties for quick development.
+* [CleanTranscript](https://cleantranscript.com/mcp) - Free, stateless Streamable HTTP Remote MCP server and zero-dependency MIT CLI for extracting clean, timestamp-free YouTube transcripts and Obsidian Markdown. [![youtube-transcript-toolkit](https://img.shields.io/github/stars/zhaolinnan12/youtube-transcript-toolkit?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/zhaolinnan12/youtube-transcript-toolkit)
 * [Metorial](https://metorial.com) - Connect AI agents to 600+ integrations with a single interface. OAuth, scaling, and monitoring included.
 * [Nango](https://www.nango.dev) - Hundreds of pre-built product integrations with 250+ APIs, customizable in code. [![Nango](https://img.shields.io/github/stars/nangoHQ/nango?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/NangoHQ/nango)
 * [Panora](https://panora.dev) - Easy, flexible API to add customer-facing integrations to your SaaS product. [![Panora](https://img.shields.io/github/stars/panoratech/panora?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/panoratech/panora)
