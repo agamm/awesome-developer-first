@@ -129,6 +129,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 ## Automation
 *Automate workflows via APIs and SDKs.*
 * [Abstra](http://abstra.io/) - Python-based workflow engine for custom business processes.
+* [Inngest](https://www.inngest.com/) - Durable execution platform for reliable workflows, background jobs and AI agents, with SDKs for your existing codebase. [![inngest](https://img.shields.io/github/stars/inngest/inngest?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/inngest/inngest)
 * [Lil'bots](https://www.lilbots.io/) - Create and deploy automation scripts in JavaScript or Python and deploy them to the cloud instantly, with free built-in APIs like OpenAI, Anthropic, and more.
 * [n8n](http://n8n.io/) - Free and source-available fair-code licensed workflow automation tool. [![n8n](https://img.shields.io/github/stars/n8n-io/n8n?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/n8n-io/n8n)
 * [Potpie](https://potpie.ai) - Open source AI agents for your codebase in minutes. Use pre-built agents for Q&A, testing, debugging, and system design, or create your own purpose-built agents. [![potpie](https://img.shields.io/github/stars/potpie-ai/potpie?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/potpie-ai/potpie)
