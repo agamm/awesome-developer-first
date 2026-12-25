@@ -66,6 +66,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Cline](https://cline.bot/) - Open-source VS Code plugin for Claude as a coding assistant. [![cline](https://img.shields.io/github/stars/cline/cline?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/cline/cline)
 * [CodeParrot](https://codeparrot.ai/) - Frontend component AI assistant for VS Code.
 * [CodeSquire](https://codesquire.ai) - Browser extension for AI generation in Jupyter/BigQuery etc.
+* [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android app running native ARM64 Codex CLI with an on-device background virtual screen and multi-provider BYOK. [![codex go](https://img.shields.io/github/stars/chongyangzhang92-hub/codex-go?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/chongyangzhang92-hub/codex-go)
 * [Cody](https://sourcegraph.com/cody) - Sourcegraph’s coding assistant.
 * [Continue](https://www.continue.dev/) - AI coding assistant for VS Code and JetBrains.
 * [Cursor](https://www.cursor.com/) - A VS Code fork built from the ground up with AI.
