@@ -401,6 +401,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 ## Natural Language Processing
 *Interactions with natural language.*
 * [DialogFlow](https://cloud.google.com/dialogflow) - Voice/text chatbot framework by Google. 
+* [SuperToken](https://supertoken.id/docs/) - Prepaid OpenAI- and Anthropic-compatible AI API gateway giving developers one endpoint for 20 active paid models.
 
 ## Orchestration
 *Orchestration tools for (micro) services.*
