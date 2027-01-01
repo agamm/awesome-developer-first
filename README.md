@@ -65,6 +65,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Beacon.sh](https://beacon.sh/) - Self‑improving memory for coding agents. [![beacon.sh](https://img.shields.io/github/stars/Asymptote-Labs/agent-beacon?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/Asymptote-Labs/agent-beacon)
 * [Cline](https://cline.bot/) - Open-source VS Code plugin for Claude as a coding assistant. [![cline](https://img.shields.io/github/stars/cline/cline?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)](https://github.com/cline/cline)
 * [CodeParrot](https://codeparrot.ai/) - Frontend component AI assistant for VS Code.
+* [Veselo AI](https://veselo.ai/en/) - Unified OpenAI & Anthropic API gateway (306+ models), OAuth 2.1 remote MCP server, and zero-dependency SDKs & CLI. [![veselo-ai](https://img.shields.io/github/stars/KOLAYDER69/veselo-ai.svg?style=social)](https://github.com/KOLAYDER69/veselo-ai)
 * [CodeSquire](https://codesquire.ai) - Browser extension for AI generation in Jupyter/BigQuery etc.
 * [Cody](https://sourcegraph.com/cody) - Sourcegraph’s coding assistant.
 * [Continue](https://www.continue.dev/) - AI coding assistant for VS Code and JetBrains.
