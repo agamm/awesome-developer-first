@@ -367,6 +367,7 @@ For the latest additions [click here](https://github.com/agamm/awesome-developer
 * [Propexo](https://www.propexo.com/) - Unified API to integrate with property management systems.
 * [SignatureAPI](https://signatureapi.com) - API-first electronic signatures.
 * [Trophy](https://trophy.so) - APIs for gamified product experiences.
+- [Feedvote](https://feedvote.app) - Developer-first customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Monitoring
 *Monitoring your production application.*
